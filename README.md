@@ -1,3 +1,4 @@
 ## IceWM man pages
 
-[Man pages](/man) for [![IceWM](/images/logo.jpg)](/).
+[Man pages](https://ice-wm.org/man)
+for [![IceWM](https://ice-wm.org/images/logo.jpg)](https://ice-wm.org/).

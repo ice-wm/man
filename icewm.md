@@ -521,13 +521,18 @@ in the window menu of the window frame.
 
 ## DRAG AND DROP
 
-The task bar supports drag and drop operations. When a drag
-is in progress, the destination window can be activated by
-hovering the drag icon over the task button for that window.
-Alternatively, the current workspace can be changed by
-hovering the drag icon over the desired workspace button.
-When edge switching is enabled, the current workspace can
-also be changed by bringing the drag icon to the screen edge.
+Drag and drop is supported in the following ways:
+
+- Hovering a drag icon over a task button or a tray icon for
+_AutoRaiseDelay_ milliseconds raises the application window.
+- Hovering a drag icon over a workspace button for at least
+_AutoRaiseDelay_ milliseconds activates that workspace.
+- When edge switching is enabled, bringing the drag icon to the screen
+edge for _EdgeSwitchDelay_ milliseconds changes the current workspace.
+- A hidden taskbar is shown after hovering a drag icon
+over its edge for _AutoShowDelay_ milliseconds.
+- A window list window that has scrollbars will scroll when hovering
+a drag icon over the scrollbar scroll arrows.
 
 ## ADDRESS BAR
 

@@ -613,7 +613,7 @@ The following preferences affect the [icewm(1)](icewm) task bar:
 
 - **ShapesProtectClientWindow**=1
 
-    Don't cut client windows by shapes set trough frame corner pixmap.
+    Don't cut client windows by shapes set through frame corner pixmap.
 
 - **XRRDisable**=1
 

@@ -13,7 +13,7 @@ title: "icewm-menu-xrandr(1)"
 
 **icewm-menu-xrandr** is a helper to manage multi-screen configurations
 in a semi-automated way. It is a regular icewm menu generator that
-detects the available xrandr screens (i.e. connected monitors) and
+detects the available xrandr screens (i.e., connected monitors) and
 creates menu entries that call the xrandr command to setup this
 configuration.
 
@@ -56,7 +56,7 @@ Name" field or from the "Unspecified ASCII text" fields (concatenated).
 - **--activate combo-name**
 
     A shortcut to run the activation command of the specified combo, just
-    like _IceWM_ would run the commmand when selected from the menu or
+    like _IceWM_ would run the command when selected from the menu or
     quick-switch dialog. The _combo-name_ parameter needs to match the
     displayed name exactly.
 
